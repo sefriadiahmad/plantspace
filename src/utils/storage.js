@@ -14,7 +14,8 @@ function isValidCartItem(item) {
     Number.isInteger(item.quantity) &&
     item.quantity >= 1 &&
     Number.isInteger(item.stock) &&
-    item.stock >= 0
+    item.stock >= 1 &&
+    item.quantity <= item.stock
   )
 }
 

@@ -34,6 +34,9 @@ describe('cart storage', () => {
 
     localStorage.setItem('plantspace-cart', JSON.stringify([{ productId: '', price: 1 }]))
     expect(readCart()).toEqual([])
+
+    localStorage.setItem('plantspace-cart', JSON.stringify([{ ...validCart[0], quantity: 4, stock: 3 }]))
+    expect(readCart()).toEqual([])
   })
 
   it('does not throw when localStorage access fails', () => {

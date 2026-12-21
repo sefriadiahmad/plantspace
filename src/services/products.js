@@ -6,11 +6,11 @@ function getApiUrl(path) {
   return new URL(endpoint, window.location.origin).toString()
 }
 
-async function getJson(path, signal) {
+async function getJson(path, signal, nullOnNotFound = false) {
   try {
     const response = await fetch(getApiUrl(path), { signal })
 
-    if (response.status === 404) return null
+    if (nullOnNotFound && response.status === 404) return null
     if (!response.ok) throw new Error('request_failed')
 
     return response.json()
@@ -26,5 +26,5 @@ export async function getProducts(signal) {
 }
 
 export function getProduct(id, signal) {
-  return getJson(`products/${encodeURIComponent(id)}`, signal)
+  return getJson(`products/${encodeURIComponent(id)}`, signal, true)
 }

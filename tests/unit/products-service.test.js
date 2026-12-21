@@ -23,6 +23,12 @@ describe('product API service', () => {
     await expect(getProduct('missing')).resolves.toBeNull()
   })
 
+  it('treats a missing products collection as an API error', async () => {
+    server.use(http.get('*/api/products', () => new HttpResponse(null, { status: 404 })))
+
+    await expect(getProducts()).rejects.toThrow('Produk belum dapat dimuat. Coba lagi.')
+  })
+
   it('throws a user-safe error for a failed response', async () => {
     server.use(http.get('*/api/products', () => new HttpResponse(null, { status: 500 })))
 
