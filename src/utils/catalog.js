@@ -70,3 +70,21 @@ export function getFeaturedProducts(products, limit = 4) {
 
   return [...available, ...outOfStock].slice(0, limit)
 }
+
+const KNOWN_ATTRIBUTES = [
+  ['material', 'Bahan'],
+  ['composition', 'Komposisi'],
+  ['application', 'Cara pakai'],
+]
+
+export function getVisibleAttributes(product) {
+  const attrs = product?.attributes
+  if (!attrs || typeof attrs !== 'object') return []
+
+  return KNOWN_ATTRIBUTES.flatMap(([key, label]) => {
+    const raw = attrs[key]
+    if (typeof raw !== 'string') return []
+    const value = raw.trim()
+    return value ? [{ label, value }] : []
+  })
+}
