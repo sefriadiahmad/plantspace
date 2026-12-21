@@ -251,9 +251,129 @@ summary {
   gap: 0.5rem;
 }
 
+.catalog-page {
+  display: grid;
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+.catalog-page__header h1 {
+  margin: 0;
+  font-family: "Playfair Display", Georgia, serif;
+  color: var(--color-forest);
+}
+
+.catalog-page__header p {
+  margin: 0.5rem 0 0;
+  color: var(--color-muted);
+}
+
+.catalog-page__layout {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.catalog-page__sidebar,
+.catalog-filters {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.catalog-filters__field,
+.catalog-filters__fieldset {
+  display: grid;
+  gap: 0.375rem;
+}
+
+.catalog-filters__fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.catalog-filters__fieldset label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+}
+
+.catalog-filters input,
+.catalog-filters select,
+.catalog-page__mobile-filters > button,
+.filter-dialog button {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid var(--color-border);
+  border-radius: 0.375rem;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  padding: 0 0.75rem;
+}
+
+.catalog-filters button,
+.filter-dialog__actions button:last-child {
+  border: 0;
+  background: var(--color-forest);
+  color: var(--color-surface);
+}
+
+.catalog-page__count {
+  margin: 0 0 1rem;
+  color: var(--color-muted);
+}
+
+.catalog-page__error {
+  margin: 0 0 1rem;
+  color: #b54747;
+}
+
+.product-grid {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.filter-dialog {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--color-canvas);
+  overflow: auto;
+}
+
+.filter-dialog__header,
+.filter-dialog__actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
 @media (min-width: 768px) {
   .site-header__menu {
     display: none;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .catalog-page__layout {
+    grid-template-columns: 16rem minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
