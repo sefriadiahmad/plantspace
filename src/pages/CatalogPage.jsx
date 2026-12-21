@@ -1,14 +1,17 @@
 import { useEffect, useRef, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 
 import CatalogFilters from '../components/catalog/CatalogFilters'
 import FilterDialog from '../components/catalog/FilterDialog'
 import ProductGrid from '../components/catalog/ProductGrid'
 import AsyncState from '../components/common/AsyncState'
 import {
+  CATEGORIES,
   INITIAL_FILTERS,
   applyFilterChange,
   getTypesForCategory,
 } from '../config/filters'
+import { useDocumentMeta } from '../hooks/useDocumentMeta'
 import { useProducts } from '../hooks/useProducts'
 import { filterAndSortProducts, getPriceRangeError } from '../utils/catalog'
 
@@ -35,8 +38,19 @@ function useDesktopFilters() {
 }
 
 export default function CatalogPage() {
+  useDocumentMeta(
+    'PlantSpace | Katalog Tanaman Hias',
+    'Cari dan saring koleksi tanaman hias, pot, planter, dan perlengkapan berkebun di PlantSpace.',
+  )
+
+  const [searchParams] = useSearchParams()
+  const initialCategory = searchParams.get('category')
   const { products, status, retry } = useProducts()
-  const [filters, setFilters] = useState(INITIAL_FILTERS)
+  const [filters, setFilters] = useState(() => (
+    CATEGORIES.includes(initialCategory)
+      ? applyFilterChange(INITIAL_FILTERS, { category: initialCategory })
+      : INITIAL_FILTERS
+  ))
   const [filterOpen, setFilterOpen] = useState(false)
   const isDesktop = useDesktopFilters()
   const triggerRef = useRef(null)

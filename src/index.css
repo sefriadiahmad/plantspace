@@ -356,9 +356,151 @@ summary {
   justify-content: space-between;
 }
 
+.cta-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 1.25rem;
+  border-radius: 0.375rem;
+  background: var(--color-forest);
+  color: var(--color-surface);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.home-page,
+.about-page,
+.not-found-page {
+  display: grid;
+  gap: 2.5rem;
+  padding: 1.5rem 1rem;
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.home-page h1,
+.home-page h2,
+.about-page h1,
+.about-page h2,
+.not-found-page h1 {
+  margin: 0;
+  font-family: "Playfair Display", Georgia, serif;
+  color: var(--color-forest);
+}
+
+.hero {
+  display: grid;
+  gap: 1.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.hero__content {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+  justify-items: start;
+}
+
+.hero__content p,
+.hero__visual figcaption,
+.about-page__notice {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.hero__visual {
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.hero__placeholder {
+  display: grid;
+  place-items: center;
+  min-height: 14rem;
+  padding: 1.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1.5rem 0.5rem 1.5rem 0.5rem;
+  background: var(--color-sage-light);
+  color: var(--color-forest);
+  text-align: center;
+  font-weight: 500;
+}
+
+.home-categories,
+.home-featured,
+.home-guide,
+.about-page__sections {
+  display: grid;
+  gap: 1rem;
+}
+
+.home-featured__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.category-links {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.category-links a {
+  display: grid;
+  gap: 0.25rem;
+  min-height: 44px;
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+.category-links__title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.125rem;
+  color: var(--color-forest);
+}
+
+.category-links__desc {
+  color: var(--color-muted);
+  font-size: 0.9375rem;
+}
+
+.not-found-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.not-found-page__actions a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
 @media (min-width: 768px) {
   .site-header__menu {
     display: none;
+  }
+
+  .hero {
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+  }
+
+  .category-links {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .product-grid {

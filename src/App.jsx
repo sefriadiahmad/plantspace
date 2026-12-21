@@ -2,15 +2,20 @@ import { Route, Routes } from 'react-router-dom'
 
 import Layout from './components/layout/Layout'
 import { CartProvider } from './context/CartContext'
+import AboutPage from './pages/AboutPage'
 import CatalogPage from './pages/CatalogPage'
+import HomePage from './pages/HomePage'
+import NotFoundPage from './pages/NotFoundPage'
 
 export default function App() {
   return (
     <CartProvider>
       <Routes>
         <Route element={<Layout />}>
-          <Route index element={<h1>PlantSpace</h1>} />
+          <Route index element={<HomePage />} />
           <Route path="catalog" element={<CatalogPage />} />
+          <Route path="about" element={<AboutPage />} />
+          <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>
     </CartProvider>

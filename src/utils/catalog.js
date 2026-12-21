@@ -59,3 +59,14 @@ export function filterAndSortProducts(products, filters = {}) {
 
   return results
 }
+
+export function getFeaturedProducts(products, limit = 4) {
+  const list = Array.isArray(products) ? products : []
+  const featured = list.filter((product) => product?.isFeatured)
+  const source = featured.length > 0 ? featured : list
+
+  const available = source.filter((product) => isPurchasable(product))
+  const outOfStock = source.filter((product) => !isPurchasable(product))
+
+  return [...available, ...outOfStock].slice(0, limit)
+}

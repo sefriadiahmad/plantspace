@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import {
   filterAndSortProducts,
+  getFeaturedProducts,
   getPriceRangeError,
   getStockLabel,
   isPurchasable,
@@ -120,5 +121,18 @@ describe('filterAndSortProducts', () => {
 
   it('returns a stable empty array for no matching products', () => {
     expect(filterAndSortProducts(products, { query: 'tidak ada' })).toEqual([])
+  })
+
+  it('returns up to limit featured products with available items first', () => {
+    const featuredList = [
+      { ...products[1], id: 'f-oos', isFeatured: true, stock: 0, stockStatus: 'out_of_stock' },
+      { ...products[0], id: 'f-1', isFeatured: true, stock: 2 },
+      { ...products[2], id: 'f-2', isFeatured: true, stock: 4 },
+      { ...products[0], id: 'non-f', isFeatured: false, stock: 9 },
+    ]
+
+    expect(getFeaturedProducts(featuredList, 2).map((p) => p.id)).toEqual(['f-1', 'f-2'])
+    expect(getFeaturedProducts(featuredList, 4).map((p) => p.id)).toEqual(['f-1', 'f-2', 'f-oos'])
+    expect(getFeaturedProducts([], 4)).toEqual([])
   })
 })
