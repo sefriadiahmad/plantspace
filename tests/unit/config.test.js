@@ -1,9 +1,10 @@
 import { createElement } from 'react'
-import { render, screen } from '@testing-library/react'
+import { screen } from '@testing-library/react'
 import { describe, expect, it } from 'vitest'
 
 import App from '../../src/App'
 import { getStoreConfig } from '../../src/config/store'
+import { renderWithProviders } from '../../src/test/render'
 
 describe('store configuration', () => {
   it('uses /api when no API base URL is configured', () => {
@@ -17,7 +18,7 @@ describe('store configuration', () => {
 
 describe('application shell', () => {
   it('provides a skip link and main landmark', () => {
-    render(createElement(App))
+    renderWithProviders(createElement(App))
 
     expect(screen.getByRole('link', { name: 'Lewati ke konten utama' })).toHaveAttribute(
       'href',

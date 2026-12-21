@@ -27,6 +27,7 @@
     "@testing-library/user-event": "latest",
     "@vitest/coverage-v8": "latest",
     "autoprefixer": "latest",
+    "axe-core": "^4.14.1",
     "eslint": "latest",
     "eslint-plugin-react-hooks": "latest",
     "eslint-plugin-react-refresh": "latest",

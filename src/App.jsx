@@ -1,14 +1,16 @@
+import { Route, Routes } from 'react-router-dom'
+
+import Layout from './components/layout/Layout'
 import { CartProvider } from './context/CartContext'
 
 export default function App() {
   return (
     <CartProvider>
-      <a className="skip-link" href="#main-content">
-        Lewati ke konten utama
-      </a>
-      <main id="main-content" tabIndex="-1">
-        <h1>PlantSpace</h1>
-      </main>
+      <Routes>
+        <Route element={<Layout />}>
+          <Route index element={<h1>PlantSpace</h1>} />
+        </Route>
+      </Routes>
     </CartProvider>
   )
 }
