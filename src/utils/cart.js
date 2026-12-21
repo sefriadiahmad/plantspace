@@ -1,4 +1,5 @@
 import { isPurchasable } from './catalog'
+import { formatRupiah } from './currency'
 
 function clampQuantity(quantity, stock) {
   const requested = Number.parseInt(quantity, 10)
@@ -44,4 +45,101 @@ export function removeItem(items, productId) {
 
 export function getCartTotal(items) {
   return items.reduce((total, item) => total + item.price * item.quantity, 0)
+}
+
+export function validateCart(items, products = []) {
+  const productMap = new Map(
+    (Array.isArray(products) ? products : []).map((product) => [product.id, product]),
+  )
+  const issues = []
+
+  const validatedItems = items.map((item) => {
+    const serverProduct = productMap.get(item.productId)
+
+    if (!serverProduct) {
+      const issue = {
+        productId: item.productId,
+        name: item.name,
+        type: 'missing',
+        blocking: true,
+        message: `${item.name} tidak lagi tersedia di katalog. Hapus item ini untuk melanjutkan.`,
+      }
+      issues.push(issue)
+      return { ...item, status: 'missing', issue }
+    }
+
+    if (!isPurchasable(serverProduct)) {
+      const issue = {
+        productId: item.productId,
+        name: serverProduct.name,
+        type: 'out_of_stock',
+        blocking: true,
+        message: `${serverProduct.name} sedang habis stok. Hapus item ini untuk melanjutkan.`,
+      }
+      issues.push(issue)
+      return {
+        ...item,
+        name: serverProduct.name,
+        price: serverProduct.price,
+        stock: 0,
+        status: 'out_of_stock',
+        issue,
+      }
+    }
+
+    if (item.quantity > serverProduct.stock) {
+      const issue = {
+        productId: item.productId,
+        name: serverProduct.name,
+        type: 'excess_quantity',
+        blocking: true,
+        message: `Stok ${serverProduct.name} tersisa ${serverProduct.stock}. Kurangi jumlah atau hapus item ini untuk melanjutkan.`,
+      }
+      issues.push(issue)
+      return {
+        ...item,
+        name: serverProduct.name,
+        price: serverProduct.price,
+        stock: serverProduct.stock,
+        status: 'excess_quantity',
+        issue,
+      }
+    }
+
+    if (serverProduct.price !== item.price) {
+      const issue = {
+        productId: item.productId,
+        name: serverProduct.name,
+        type: 'price_changed',
+        blocking: false,
+        message: `Harga ${serverProduct.name} diperbarui menjadi ${formatRupiah(serverProduct.price)}.`,
+      }
+      issues.push(issue)
+      return {
+        ...item,
+        name: serverProduct.name,
+        price: serverProduct.price,
+        stock: serverProduct.stock,
+        status: 'price_changed',
+        issue,
+      }
+    }
+
+    return {
+      ...item,
+      name: serverProduct.name,
+      price: serverProduct.price,
+      stock: serverProduct.stock,
+      status: 'valid',
+      issue: null,
+    }
+  })
+
+  const hasBlockingIssue = issues.some((issue) => issue.blocking)
+
+  return {
+    items: validatedItems,
+    isValid: items.length > 0 && !hasBlockingIssue,
+    issues,
+  }
 }
