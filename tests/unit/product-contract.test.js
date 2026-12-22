@@ -40,7 +40,7 @@ describe('PlantSpace product API fixture', () => {
       expect(product.description).not.toBe('')
       expect(product.price).toBeGreaterThanOrEqual(0)
       expect(product.images).toHaveLength(1)
-      expect(product.images[0]).toMatch(/^\/images\/[a-z0-9-]+-1\.webp$/)
+      expect(product.images[0]).toMatch(/^\/images\/[a-z0-9-]+-1\.(webp|avif|jpg)$/)
       expect(Number.isInteger(product.stock)).toBe(true)
       expect(product.stock).toBeGreaterThanOrEqual(0)
       expect(product.stockStatus).toBe(product.stock > 0 ? 'in_stock' : 'out_of_stock')

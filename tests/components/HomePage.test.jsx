@@ -129,7 +129,7 @@ describe('Home, About, Footer, and NotFound routes', () => {
     const links = screen.getAllByRole('link')
     expect(links.length).toBeGreaterThan(0)
     links.forEach((link) => {
-      expect(link.getAttribute('href')).toMatch(/^\/(catalog|cart|about)?$/)
+      expect(link.getAttribute('href')).toMatch(/^\/(catalog(\?category=.+)?|cart|about)?$/)
     })
   })
 

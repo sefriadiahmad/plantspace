@@ -24,12 +24,13 @@ export default function ProductCard({ product }) {
       {available ? (
         <button
           type="button"
+          aria-label={`Tambah ${product.name} ke keranjang`}
           onClick={() => {
             addItem(product, 1)
             setAnnouncement(`${product.name} ditambahkan ke keranjang.`)
           }}
         >
-          Tambah {product.name} ke keranjang
+          Tambah +
         </button>
       ) : null}
       <p role="status">{announcement}</p>

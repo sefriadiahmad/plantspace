@@ -82,7 +82,13 @@ export default function CatalogPage() {
     <section className="catalog-page" aria-labelledby="catalog-heading">
       <header className="catalog-page__header">
         <h1 id="catalog-heading">Katalog</h1>
-        <p>Temukan tanaman, pot, dan perlengkapan berkebun sesuai kebutuhan Anda.</p>
+        <p className="catalog-page__lead">
+          Temukan tanaman, pot, dan perlengkapan berkebun sesuai kebutuhan Anda.
+        </p>
+        <p className="catalog-page__note">
+          Saring koleksi berdasarkan kategori, jenis, tingkat perawatan, pencahayaan, rentang harga,
+          serta status ketersediaan stok sebelum memesan langsung atau lewat keranjang WhatsApp.
+        </p>
       </header>
 
       {status === 'loading' || status === 'error' || status === 'empty' ? (

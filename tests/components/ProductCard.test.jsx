@@ -29,7 +29,9 @@ describe('ProductCard', () => {
     expect(screen.getByText('Tanaman · Tanaman Indoor')).toBeInTheDocument()
     expect(screen.getByText((_, element) => element?.textContent?.replace(/\s/g, '') === 'Rp185.000')).toBeInTheDocument()
     expect(screen.getByText('Tersedia')).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: 'Tambah Monstera Deliciosa ke keranjang' })).toBeInTheDocument()
+    const addButton = screen.getByRole('button', { name: 'Tambah Monstera Deliciosa ke keranjang' })
+    expect(addButton).toBeInTheDocument()
+    expect(addButton).toHaveTextContent('Tambah +')
   })
 
   it('adds an available product and announces the outcome without moving focus', async () => {

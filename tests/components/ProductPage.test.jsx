@@ -52,11 +52,12 @@ describe('ProductPage and ProductActions', () => {
       '/images/monstera-2.webp',
     )
 
-    expect(screen.getByText(/Rp\s?185\.000/)).toBeInTheDocument()
-    expect(screen.getByText('Tanaman')).toBeInTheDocument()
-    expect(screen.getByText('Tanaman Indoor')).toBeInTheDocument()
-    expect(screen.getByText(plantProduct.size)).toBeInTheDocument()
-    expect(screen.getByText('Tersedia')).toBeInTheDocument()
+    const main = screen.getByRole('main')
+    expect(within(main).getByText(/Rp\s?185\.000/)).toBeInTheDocument()
+    expect(within(main).getByText('Tanaman')).toBeInTheDocument()
+    expect(within(main).getByText('Tanaman Indoor')).toBeInTheDocument()
+    expect(within(main).getByText(plantProduct.size)).toBeInTheDocument()
+    expect(within(main).getByText('Tersedia')).toBeInTheDocument()
 
     // Plant care attributes appear for a plant
     expect(screen.getByText('Mudah')).toBeInTheDocument()
