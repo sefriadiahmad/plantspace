@@ -1,7 +1,7 @@
-import { useState } from 'react'
 import { Link } from 'react-router-dom'
 
 import { useCart } from '../../context/CartContext'
+import { useToast } from '../../context/ToastContext'
 import { isPurchasable } from '../../utils/catalog'
 import { formatRupiah } from '../../utils/currency'
 import ProductImage from '../common/ProductImage'
@@ -9,7 +9,7 @@ import StockBadge from '../common/StockBadge'
 
 export default function ProductCard({ product }) {
   const { addItem } = useCart()
-  const [announcement, setAnnouncement] = useState('')
+  const { showToast } = useToast()
   const available = isPurchasable(product)
 
   return (
@@ -21,19 +21,18 @@ export default function ProductCard({ product }) {
       <p>{product.category} · {product.type}</p>
       <p className="product-card__price">{formatRupiah(product.price)}</p>
       <StockBadge product={product} />
-      {available ? (
-        <button
-          type="button"
-          aria-label={`Tambah ${product.name} ke keranjang`}
-          onClick={() => {
-            addItem(product, 1)
-            setAnnouncement(`${product.name} ditambahkan ke keranjang.`)
-          }}
-        >
-          Tambah +
-        </button>
-      ) : null}
-      <p role="status">{announcement}</p>
+      <button
+        type="button"
+        className="product-card__add"
+        disabled={!available}
+        aria-label={`Tambah ${product.name} ke keranjang`}
+        onClick={() => {
+          addItem(product, 1)
+          showToast(`${product.name} ditambahkan ke keranjang.`)
+        }}
+      >
+        Tambah +
+      </button>
     </article>
   )
 }

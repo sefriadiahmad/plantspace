@@ -41,16 +41,20 @@ describe('ProductCard', () => {
 
     await user.click(button)
 
-    expect(screen.getByRole('status')).toHaveTextContent('Monstera Deliciosa ditambahkan ke keranjang.')
+    const toast = screen.getByRole('status')
+    expect(toast).toHaveTextContent('Monstera Deliciosa ditambahkan ke keranjang.')
+    expect(toast.closest('.toast-region')).not.toBeNull()
     expect(button).toHaveFocus()
   })
 
-  it('keeps an unavailable product discoverable but does not expose purchase actions', () => {
+  it('keeps an unavailable product discoverable but purchase actions are disabled', () => {
     renderWithProviders(<ProductCard product={unavailableProduct} />)
 
     expect(screen.getByRole('link', { name: /monstera deliciosa/i })).toHaveAttribute('href', '/product/plant-002')
     expect(screen.getByText('Stok Habis')).toBeInTheDocument()
-    expect(screen.queryByRole('button', { name: /tambah.*keranjang|beli langsung/i })).not.toBeInTheDocument()
+    const addButton = screen.getByRole('button', { name: 'Tambah Monstera Deliciosa ke keranjang' })
+    expect(addButton).toBeInTheDocument()
+    expect(addButton).toBeDisabled()
   })
 
   it('has no accessibility violations', async () => {

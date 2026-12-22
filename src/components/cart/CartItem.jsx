@@ -19,7 +19,10 @@ export default function CartItem({ item, onUpdateQuantity, onRemove }) {
         <Link className="cart-item__name" to={`/product/${item.productId}`}>
           {item.name}
         </Link>
-        <p className="cart-item__price">{formatRupiah(item.price)}</p>
+        <div className="cart-item__price-row">
+          <span className="cart-item__quantity">x{item.quantity}</span>
+          <p className="cart-item__price">{formatRupiah(item.price)}</p>
+        </div>
         <p className="cart-item__subtotal">Subtotal: {formatRupiah(subtotal)}</p>
         {item.issue ? (
           <p className="cart-item__issue">{item.issue.message}</p>
@@ -32,6 +35,7 @@ export default function CartItem({ item, onUpdateQuantity, onRemove }) {
             value={item.quantity}
             min={1}
             max={maxQuantity}
+            showValue={false}
             onChange={(next) => onUpdateQuantity(item.productId, next)}
           />
         ) : null}
@@ -39,7 +43,7 @@ export default function CartItem({ item, onUpdateQuantity, onRemove }) {
         {item.status === 'excess_quantity' ? (
           <button
             type="button"
-            className="cta-secondary"
+            className="cta-secondary cart-item__adjust"
             onClick={() => onUpdateQuantity(item.productId, item.stock)}
           >
             Sesuaikan jumlah {item.name} ke {item.stock}
@@ -48,11 +52,11 @@ export default function CartItem({ item, onUpdateQuantity, onRemove }) {
 
         <button
           type="button"
-          className="cta-secondary"
+          className="cart-item__remove"
           aria-label={`Hapus ${item.name} dari keranjang`}
           onClick={() => onRemove(item.productId)}
         >
-          Hapus {item.name}
+          Hapus
         </button>
       </div>
     </li>

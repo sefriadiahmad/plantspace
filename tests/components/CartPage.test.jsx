@@ -78,6 +78,9 @@ describe('CartPage', () => {
 
     await user.click(within(plantRow).getByRole('button', { name: new RegExp(`Hapus ${plant1.name}`, 'i') }))
     expect(screen.queryByText(plant1.name)).not.toBeInTheDocument()
+    const toast = screen.getByRole('status')
+    expect(toast).toHaveTextContent(`${plant1.name} dihapus dari keranjang.`)
+    expect(toast.closest('.toast-region')).not.toBeNull()
     const summary = screen.getByRole('complementary', { name: 'Ringkasan Belanja' })
     expect(within(summary).getByText(/Rp\s?90\.000/)).toBeInTheDocument()
   })

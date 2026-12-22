@@ -4,6 +4,7 @@ import CartItem from '../components/cart/CartItem'
 import CartSummary from '../components/cart/CartSummary'
 import { storeConfig } from '../config/store'
 import { useCart } from '../context/CartContext'
+import { useToast } from '../context/ToastContext'
 import { useCartValidation } from '../hooks/useCartValidation'
 import { useDocumentMeta } from '../hooks/useDocumentMeta'
 import { getCartTotal } from '../utils/cart'
@@ -16,6 +17,7 @@ export default function CartPage({ store = storeConfig }) {
   )
 
   const { items, itemCount, updateQuantity, removeItem } = useCart()
+  const { showToast } = useToast()
   const { validation, status, retry, revalidate } = useCartValidation(items)
 
   const displayItems = validation.items
@@ -72,7 +74,11 @@ export default function CartPage({ store = storeConfig }) {
                   key={item.productId}
                   item={item}
                   onUpdateQuantity={updateQuantity}
-                  onRemove={removeItem}
+                  onRemove={(productId) => {
+                    const removed = displayItems.find((entry) => entry.productId === productId)
+                    removeItem(productId)
+                    if (removed) showToast(`${removed.name} dihapus dari keranjang.`)
+                  }}
                 />
               ))}
             </ul>
