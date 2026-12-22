@@ -89,6 +89,27 @@ export default function ProductActions({ product, store = storeConfig }) {
           {addedNotice}
         </p>
       ) : null}
+
+      <ul className="product-trust" aria-label="Jaminan dan pengiriman">
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M20 6L9 17l-5-5" />
+          </svg>
+          <span>Garansi tanaman segar saat tiba</span>
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M20 6L9 17l-5-5" />
+          </svg>
+          <span>Packing aman khusus tanaman &amp; pot</span>
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M20 6L9 17l-5-5" />
+          </svg>
+          <span>Gratis konsultasi perawatan via WhatsApp</span>
+        </li>
+      </ul>
     </div>
   )
 }

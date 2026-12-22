@@ -71,38 +71,48 @@ function FilterDialogPanel({
   }
 
   return (
-    <div
-      ref={dialogRef}
-      className="filter-dialog"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="filter-dialog-title"
-    >
-      <div className="filter-dialog__header">
-        <h2 id="filter-dialog-title">Filter produk</h2>
-        <button type="button" onClick={onClose}>Tutup filter</button>
-      </div>
+    <div className="filter-dialog-backdrop" onClick={(e) => { if (e.target === e.currentTarget) onClose() }}>
+      <div
+        ref={dialogRef}
+        className="filter-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="filter-dialog-title"
+      >
+        <div className="filter-dialog__handle" aria-hidden="true" />
+        <div className="filter-dialog__header">
+          <h2 id="filter-dialog-title">Filter produk</h2>
+          <button type="button" className="filter-dialog__close" onClick={onClose} aria-label="Tutup filter">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M18 6L6 18" />
+              <path d="M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
 
-      <CatalogFilters
-        filters={draft}
-        onChange={updateDraft}
-        onReset={handleReset}
-        types={getTypesForCategory(draft.category)}
-        showActions={false}
-        idPrefix="mobile-filter"
-      />
+        <div className="filter-dialog__body">
+          <CatalogFilters
+            filters={draft}
+            onChange={updateDraft}
+            onReset={handleReset}
+            types={getTypesForCategory(draft.category)}
+            showActions={false}
+            idPrefix="mobile-filter"
+          />
+        </div>
 
-      <div className="filter-dialog__actions">
-        <button type="button" onClick={handleReset}>Reset filter</button>
-        <button
-          type="button"
-          onClick={() => {
-            onApply(draft)
-            onClose()
-          }}
-        >
-          Terapkan
-        </button>
+        <div className="filter-dialog__actions">
+          <button type="button" onClick={handleReset}>Reset filter</button>
+          <button
+            type="button"
+            onClick={() => {
+              onApply(draft)
+              onClose()
+            }}
+          >
+            Terapkan
+          </button>
+        </div>
       </div>
     </div>
   )

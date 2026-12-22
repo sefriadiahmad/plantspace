@@ -30,7 +30,7 @@ export default function ProductGallery({ images = [], name }) {
               aria-pressed={index === safeIndex}
               onClick={() => setSelectedIndex(index)}
             >
-              Foto {index + 1}
+              <img src={src} alt="" loading="lazy" />
             </button>
           ))}
         </div>

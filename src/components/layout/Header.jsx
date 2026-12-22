@@ -58,6 +58,35 @@ function CartIcon() {
   )
 }
 
+function MenuIcon({ open }) {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      {open ? (
+        <>
+          <path d="M18 6L6 18" />
+          <path d="M6 6l12 12" />
+        </>
+      ) : (
+        <>
+          <path d="M4 6h16" />
+          <path d="M4 12h16" />
+          <path d="M4 18h16" />
+        </>
+      )}
+    </svg>
+  )
+}
+
 function MobileNavLinks({ cartLabel, onNavigate }) {
   return (
     <ul>
@@ -135,7 +164,7 @@ export default function Header() {
           <div className="site-header__actions">
             <NavLink to="/cart" className="site-header__cart" aria-label={cartLabel}>
               <CartIcon />
-              <span>Keranjang</span>
+              <span className="site-header__cart-text">Keranjang</span>
               {itemCount > 0 ? <span className="site-header__badge">{itemCount}</span> : null}
             </NavLink>
 
@@ -143,10 +172,11 @@ export default function Header() {
               ref={triggerRef}
               type="button"
               className="site-header__menu"
+              aria-label={open ? 'Tutup menu navigasi' : 'Buka menu navigasi'}
               aria-expanded={open}
-              onClick={() => setOpen(true)}
+              onClick={() => setOpen((prev) => !prev)}
             >
-              Buka menu navigasi
+              <MenuIcon open={open} />
             </button>
           </div>
         </div>
@@ -157,10 +187,9 @@ export default function Header() {
           ref={dialogRef}
           className="site-header__dialog"
           role="dialog"
-          aria-modal="true"
+          aria-modal="false"
           aria-label="Navigasi utama"
         >
-          <button type="button" className="site-header__close" onClick={closeMenu}>Tutup menu</button>
           <nav aria-label="Navigasi utama mobile">
             <MobileNavLinks cartLabel={cartLabel} onNavigate={closeMenu} />
           </nav>

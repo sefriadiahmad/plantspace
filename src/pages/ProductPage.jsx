@@ -1,15 +1,37 @@
+import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 
 import AsyncState from '../components/common/AsyncState'
+import ProductCard from '../components/catalog/ProductCard'
 import ProductActions from '../components/product/ProductActions'
 import ProductGallery from '../components/product/ProductGallery'
 import ProductInfo from '../components/product/ProductInfo'
 import { useDocumentMeta } from '../hooks/useDocumentMeta'
 import { useProduct } from '../hooks/useProduct'
+import { getProducts } from '../services/products'
 
 export default function ProductPage() {
   const { id } = useParams()
   const { product, status, retry } = useProduct(id)
+  const [relatedProducts, setRelatedProducts] = useState([])
+
+  useEffect(() => {
+    if (!product) return
+    const controller = new AbortController()
+    getProducts(controller.signal)
+      .then((all) => {
+        const others = all.filter((item) => item.id !== product.id)
+        const complementary =
+          product.category === 'Tanaman'
+            ? others.filter((item) => item.category !== 'Tanaman')
+            : others.filter((item) => item.category === 'Tanaman')
+        const pool = complementary.length >= 3 ? complementary : [...complementary, ...others]
+        const unique = Array.from(new Map(pool.map((item) => [item.id, item])).values())
+        setRelatedProducts(unique.slice(0, 3))
+      })
+      .catch(() => {})
+    return () => controller.abort()
+  }, [product])
 
   const pageTitle = product
     ? `${product.name} | PlantSpace`
@@ -58,6 +80,20 @@ export default function ProductPage() {
           <ProductActions key={product.id} product={product} />
         </div>
       </div>
+
+      {relatedProducts.length > 0 ? (
+        <section className="product-related" aria-labelledby="related-heading">
+          <div className="product-related__header">
+            <h2 id="related-heading">Cocok Dipadukan Dengan</h2>
+            <Link to="/catalog">Lihat semua katalog</Link>
+          </div>
+          <div className="product-related__grid">
+            {relatedProducts.map((item) => (
+              <ProductCard key={item.id} product={item} />
+            ))}
+          </div>
+        </section>
+      ) : null}
     </section>
   )
 }
