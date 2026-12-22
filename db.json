@@ -1,32 +1,615 @@
 {
   "products": [
-    {"id":"plant-001","name":"Monstera Deliciosa","slug":"monstera-deliciosa","category":"Tanaman","type":"Tanaman Indoor","description":"Tanaman berdaun lebar untuk area terang dengan cahaya tidak langsung.","price":185000,"images":["/images/monstera-deliciosa-1.jpg"],"stock":8,"stockStatus":"in_stock","size":"Tinggi sekitar 30 sampai 40 cm","care":{"difficulty":"Mudah","lightRequirement":"Cahaya terang tidak langsung","wateringFrequency":"Siram saat lapisan atas media mulai kering","placement":"Indoor"},"attributes":{},"isFeatured":true},
-    {"id":"plant-002","name":"Sirih Gading Marble Queen","slug":"sirih-gading-marble-queen","category":"Tanaman","type":"Tanaman Indoor","description":"Tanaman rambat berdaun variegata untuk rak atau pot gantung.","price":65000,"images":["/images/sirih-gading-marble-queen-1.jpg"],"stock":12,"stockStatus":"in_stock","size":"Panjang sulur sekitar 25 cm","care":{"difficulty":"Mudah","lightRequirement":"Cahaya sedang tidak langsung","wateringFrequency":"Siram saat media mulai mengering","placement":"Indoor"},"attributes":{},"isFeatured":true},
-    {"id":"plant-003","name":"Lidah Mertua Laurentii","slug":"lidah-mertua-laurentii","category":"Tanaman","type":"Tanaman Indoor","description":"Tanaman tegak dengan daun hijau bertepi kuning untuk sudut ruangan.","price":95000,"images":["/images/lidah-mertua-laurentii-1.webp"],"stock":10,"stockStatus":"in_stock","size":"Tinggi sekitar 45 cm","care":{"difficulty":"Mudah","lightRequirement":"Cahaya rendah hingga terang tidak langsung","wateringFrequency":"Siram setelah media mengering","placement":"Indoor"},"attributes":{},"isFeatured":false},
-    {"id":"plant-004","name":"Calathea Orbifolia","slug":"calathea-orbifolia","category":"Tanaman","type":"Tanaman Indoor","description":"Tanaman berdaun lebar berpola garis lembut yang menyukai kelembapan stabil.","price":175000,"images":["/images/calathea-orbifolia-1.webp"],"stock":4,"stockStatus":"in_stock","size":"Tinggi sekitar 35 cm","care":{"difficulty":"Sedang","lightRequirement":"Cahaya sedang tidak langsung","wateringFrequency":"Jaga media lembap tanpa tergenang","placement":"Indoor"},"attributes":{},"isFeatured":false},
-    {"id":"plant-005","name":"Philodendron Birkin","slug":"philodendron-birkin","category":"Tanaman","type":"Tanaman Indoor","description":"Philodendron berdaun hijau gelap dengan garis putih yang tumbuh rapi.","price":135000,"images":["/images/philodendron-birkin-1.webp"],"stock":6,"stockStatus":"in_stock","size":"Tinggi sekitar 30 cm","care":{"difficulty":"Sedang","lightRequirement":"Cahaya terang tidak langsung","wateringFrequency":"Siram ketika sepertiga atas media mengering","placement":"Indoor"},"attributes":{},"isFeatured":false},
-    {"id":"plant-006","name":"Palem Kuning","slug":"palem-kuning","category":"Tanaman","type":"Tanaman Outdoor","description":"Palem berdaun ramping untuk teras dengan cahaya pagi.","price":120000,"images":["/images/palem-kuning-1.jpg"],"stock":7,"stockStatus":"in_stock","size":"Tinggi sekitar 60 cm","care":{"difficulty":"Mudah","lightRequirement":"Cahaya matahari pagi","wateringFrequency":"Siram dua sampai tiga kali per minggu","placement":"Semi-outdoor"},"attributes":{},"isFeatured":true},
-    {"id":"plant-007","name":"Pucuk Merah","slug":"pucuk-merah","category":"Tanaman","type":"Tanaman Outdoor","description":"Tanaman daun berwarna muda untuk area taman yang mendapatkan matahari.","price":75000,"images":["/images/pucuk-merah-1.webp"],"stock":9,"stockStatus":"in_stock","size":"Tinggi sekitar 50 cm","care":{"difficulty":"Mudah","lightRequirement":"Matahari langsung","wateringFrequency":"Siram setiap pagi saat cuaca kering","placement":"Outdoor"},"attributes":{},"isFeatured":false},
-    {"id":"plant-008","name":"Bambu Jepang","slug":"bambu-jepang","category":"Tanaman","type":"Tanaman Outdoor","description":"Tanaman rimbun untuk pembatas area taman atau halaman.","price":90000,"images":["/images/bambu-jepang-1.webp"],"stock":0,"stockStatus":"out_of_stock","size":"Tinggi sekitar 70 cm","care":{"difficulty":"Sedang","lightRequirement":"Matahari langsung","wateringFrequency":"Siram ketika media mengering","placement":"Outdoor"},"attributes":{},"isFeatured":false},
-    {"id":"plant-009","name":"Kaktus Koboi Mini","slug":"kaktus-koboi-mini","category":"Tanaman","type":"Sukulen dan Kaktus","description":"Kaktus tegak berukuran ringkas untuk meja dekat jendela.","price":48000,"images":["/images/kaktus-koboi-mini-1.webp"],"stock":14,"stockStatus":"in_stock","size":"Tinggi sekitar 15 cm","care":{"difficulty":"Mudah","lightRequirement":"Cahaya terang hingga matahari pagi","wateringFrequency":"Siram setiap satu sampai dua minggu","placement":"Indoor"},"attributes":{},"isFeatured":false},
-    {"id":"plant-010","name":"Haworthia Zebra","slug":"haworthia-zebra","category":"Tanaman","type":"Sukulen dan Kaktus","description":"Sukulen berdaun tebal berpola garis putih yang hemat air.","price":42000,"images":["/images/haworthia-zebra-1.webp"],"stock":11,"stockStatus":"in_stock","size":"Diameter sekitar 10 cm","care":{"difficulty":"Mudah","lightRequirement":"Cahaya terang tidak langsung","wateringFrequency":"Siram setelah media benar-benar kering","placement":"Indoor"},"attributes":{},"isFeatured":false},
-    {"id":"plant-011","name":"Echeveria Rosette","slug":"echeveria-rosette","category":"Tanaman","type":"Sukulen dan Kaktus","description":"Sukulen berbentuk roset dengan warna daun hijau keabu-abuan.","price":38000,"images":["/images/echeveria-rosette-1.webp"],"stock":5,"stockStatus":"in_stock","size":"Diameter sekitar 8 cm","care":{"difficulty":"Sedang","lightRequirement":"Cahaya terang dan sirkulasi baik","wateringFrequency":"Siram ketika media mengering","placement":"Semi-outdoor"},"attributes":{},"isFeatured":false},
-    {"id":"plant-012","name":"Anggrek Bulan Putih","slug":"anggrek-bulan-putih","category":"Tanaman","type":"Tanaman Berbunga","description":"Anggrek berbunga putih untuk area terang yang terlindung dari hujan.","price":210000,"images":["/images/anggrek-bulan-putih-1.jpg"],"stock":3,"stockStatus":"in_stock","size":"Tinggi sekitar 45 cm","care":{"difficulty":"Sulit","lightRequirement":"Cahaya terang tidak langsung","wateringFrequency":"Semprot akar saat hampir kering","placement":"Indoor"},"attributes":{},"isFeatured":true},
-    {"id":"plant-013","name":"Mawar Mini Merah","slug":"mawar-mini-merah","category":"Tanaman","type":"Tanaman Berbunga","description":"Mawar berukuran ringkas untuk pot di teras dengan sinar pagi.","price":85000,"images":["/images/mawar-mini-merah-1.webp"],"stock":7,"stockStatus":"in_stock","size":"Tinggi sekitar 25 cm","care":{"difficulty":"Sedang","lightRequirement":"Matahari pagi minimal empat jam","wateringFrequency":"Siram saat permukaan media mulai kering","placement":"Semi-outdoor"},"attributes":{},"isFeatured":false},
-    {"id":"plant-014","name":"Bougenville Jingga","slug":"bougenville-jingga","category":"Tanaman","type":"Tanaman Berbunga","description":"Tanaman berbunga cerah untuk area luar ruang yang hangat.","price":110000,"images":["/images/bougenville-jingga-1.webp"],"stock":2,"stockStatus":"in_stock","size":"Tinggi sekitar 55 cm","care":{"difficulty":"Sedang","lightRequirement":"Matahari langsung","wateringFrequency":"Siram ketika media hampir kering","placement":"Outdoor"},"attributes":{},"isFeatured":false},
-    {"id":"plant-015","name":"Kemangi Wangi","slug":"kemangi-wangi","category":"Tanaman","type":"Tanaman Herbal dan Obat","description":"Herbal beraroma segar untuk ditanam di pot dekat dapur atau teras.","price":30000,"images":["/images/kemangi-wangi-1.webp"],"stock":16,"stockStatus":"in_stock","size":"Tinggi sekitar 20 cm","care":{"difficulty":"Mudah","lightRequirement":"Matahari pagi hingga sedang","wateringFrequency":"Siram setiap hari saat cuaca panas","placement":"Semi-outdoor"},"attributes":{},"isFeatured":false},
-    {"id":"plant-016","name":"Lidah Buaya","slug":"lidah-buaya","category":"Tanaman","type":"Tanaman Herbal dan Obat","description":"Tanaman berdaun tebal yang mudah dirawat di area terang.","price":45000,"images":["/images/lidah-buaya-1.webp"],"stock":13,"stockStatus":"in_stock","size":"Tinggi sekitar 25 cm","care":{"difficulty":"Mudah","lightRequirement":"Cahaya terang","wateringFrequency":"Siram setelah media mengering","placement":"Indoor"},"attributes":{},"isFeatured":false},
-    {"id":"plant-017","name":"Mint Daun Lebar","slug":"mint-daun-lebar","category":"Tanaman","type":"Tanaman Herbal dan Obat","description":"Herbal daun untuk pot kecil yang membutuhkan media lembap.","price":35000,"images":["/images/mint-daun-lebar-1.webp"],"stock":8,"stockStatus":"in_stock","size":"Tinggi sekitar 18 cm","care":{"difficulty":"Sedang","lightRequirement":"Cahaya pagi tidak langsung","wateringFrequency":"Jaga media tetap lembap","placement":"Semi-outdoor"},"attributes":{},"isFeatured":false},
-    {"id":"pot-001","name":"Pot Terracotta Klasik","slug":"pot-terracotta-klasik","category":"Pot & Planter","type":"Pot","description":"Pot terracotta berpori untuk tanaman kecil hingga sedang.","price":45000,"images":["/images/pot-terracotta-klasik-1.webp"],"stock":15,"stockStatus":"in_stock","size":"Diameter 18 cm","care":null,"attributes":{"material":"Terracotta"},"isFeatured":false},
-    {"id":"pot-002","name":"Pot Keramik Putih Matte","slug":"pot-keramik-putih-matte","category":"Pot & Planter","type":"Pot","description":"Pot keramik berlapis matte dengan lubang drainase.","price":85000,"images":["/images/pot-keramik-putih-matte-1.webp"],"stock":6,"stockStatus":"in_stock","size":"Diameter 16 cm","care":null,"attributes":{"material":"Keramik"},"isFeatured":false},
-    {"id":"pot-003","name":"Pot Plastik Terra","slug":"pot-plastik-terra","category":"Pot & Planter","type":"Pot","description":"Pot plastik ringan untuk persemaian.","price":18000,"images":["/images/pot-plastik-terra-1.webp"],"stock":25,"stockStatus":"in_stock","size":"Diameter 14 cm","care":null,"attributes":{"material":"Plastik daur ulang"},"isFeatured":false},
-    {"id":"pot-004","name":"Planter Beton Silinder","slug":"planter-beton-silinder","category":"Pot & Planter","type":"Planter","description":"Planter beton matte untuk tanaman lantai.","price":165000,"images":["/images/planter-beton-silinder-1.webp"],"stock":0,"stockStatus":"out_of_stock","size":"Diameter 28 cm","care":null,"attributes":{"material":"Beton"},"isFeatured":false},
-    {"id":"pot-005","name":"Planter Rotan Anyam","slug":"planter-rotan-anyam","category":"Pot & Planter","type":"Planter","description":"Penutup pot rotan untuk tanaman indoor.","price":125000,"images":["/images/planter-rotan-anyam-1.webp"],"stock":5,"stockStatus":"in_stock","size":"Diameter 24 cm","care":null,"attributes":{"material":"Rotan"},"isFeatured":false},
-    {"id":"supply-001","name":"Media Tanam Serbaguna","slug":"media-tanam-serbaguna","category":"Perlengkapan Berkebun","type":"Media Tanam","description":"Campuran media tanam untuk tanaman hias dalam pot.","price":28000,"images":["/images/media-tanam-serbaguna-1.webp"],"stock":20,"stockStatus":"in_stock","size":"1 liter","care":null,"attributes":{"composition":"Sekam bakar, cocopeat, dan kompos"},"isFeatured":false},
-    {"id":"supply-002","name":"Cocopeat Blok","slug":"cocopeat-blok","category":"Perlengkapan Berkebun","type":"Media Tanam","description":"Cocopeat padat yang mengembang setelah direndam air.","price":22000,"images":["/images/cocopeat-blok-1.webp"],"stock":18,"stockStatus":"in_stock","size":"650 g","care":null,"attributes":{"composition":"Serat sabut kelapa"},"isFeatured":false},
-    {"id":"supply-003","name":"Pupuk Organik Cair","slug":"pupuk-organik-cair","category":"Perlengkapan Berkebun","type":"Pupuk","description":"Pupuk cair untuk perawatan rutin tanaman hias dan herbal.","price":35000,"images":["/images/pupuk-organik-cair-1.webp"],"stock":14,"stockStatus":"in_stock","size":"250 ml","care":null,"attributes":{"application":"Campurkan sesuai petunjuk kemasan"},"isFeatured":false},
-    {"id":"supply-004","name":"Pupuk Slow Release","slug":"pupuk-slow-release","category":"Perlengkapan Berkebun","type":"Pupuk","description":"Butiran pupuk lepas lambat untuk tanaman dalam pot.","price":55000,"images":["/images/pupuk-slow-release-1.webp"],"stock":9,"stockStatus":"in_stock","size":"500 g","care":null,"attributes":{"application":"Taburkan di permukaan media"},"isFeatured":false},
-    {"id":"supply-005","name":"Sekop Tangan Baja","slug":"sekop-tangan-baja","category":"Perlengkapan Berkebun","type":"Alat/Perlengkapan Berkebun","description":"Sekop tangan untuk memindahkan media dan menanam bibit.","price":62000,"images":["/images/sekop-tangan-baja-1.webp"],"stock":10,"stockStatus":"in_stock","size":"Panjang 30 cm","care":null,"attributes":{"material":"Baja tahan karat dan kayu"},"isFeatured":false},
-    {"id":"supply-006","name":"Gunting Pangkas Mini","slug":"gunting-pangkas-mini","category":"Perlengkapan Berkebun","type":"Alat/Perlengkapan Berkebun","description":"Gunting ringkas untuk merapikan daun dan batang kecil.","price":78000,"images":["/images/gunting-pangkas-mini-1.webp"],"stock":0,"stockStatus":"out_of_stock","size":"Panjang 17 cm","care":null,"attributes":{"material":"Baja tahan karat"},"isFeatured":false}
+    {
+      "id": "plant-001",
+      "name": "Monstera Deliciosa",
+      "slug": "monstera-deliciosa",
+      "category": "Tanaman",
+      "type": "Tanaman Indoor",
+      "description": "Tanaman berdaun lebar untuk area terang dengan cahaya tidak langsung.",
+      "price": 185000,
+      "images": [
+        "/images/monstera-deliciosa-1.jpg"
+      ],
+      "stock": 8,
+      "stockStatus": "in_stock",
+      "size": "Tinggi sekitar 30 sampai 40 cm",
+      "care": {
+        "difficulty": "Mudah",
+        "lightRequirement": "Cahaya terang tidak langsung",
+        "wateringFrequency": "Siram saat lapisan atas media mulai kering",
+        "placement": "Indoor"
+      },
+      "attributes": {},
+      "isFeatured": true
+    },
+    {
+      "id": "plant-002",
+      "name": "Sirih Gading Marble Queen",
+      "slug": "sirih-gading-marble-queen",
+      "category": "Tanaman",
+      "type": "Tanaman Indoor",
+      "description": "Tanaman rambat berdaun variegata untuk rak atau pot gantung.",
+      "price": 65000,
+      "images": [
+        "/images/sirih-gading-marble-queen-1.jpg"
+      ],
+      "stock": 12,
+      "stockStatus": "in_stock",
+      "size": "Panjang sulur sekitar 25 cm",
+      "care": {
+        "difficulty": "Mudah",
+        "lightRequirement": "Cahaya sedang tidak langsung",
+        "wateringFrequency": "Siram saat media mulai mengering",
+        "placement": "Indoor"
+      },
+      "attributes": {},
+      "isFeatured": true
+    },
+    {
+      "id": "plant-003",
+      "name": "Lidah Mertua Laurentii",
+      "slug": "lidah-mertua-laurentii",
+      "category": "Tanaman",
+      "type": "Tanaman Indoor",
+      "description": "Tanaman tegak dengan daun hijau bertepi kuning untuk sudut ruangan.",
+      "price": 95000,
+      "images": [
+        "/images/lidah-mertua-laurentii-1.jpg"
+      ],
+      "stock": 10,
+      "stockStatus": "in_stock",
+      "size": "Tinggi sekitar 45 cm",
+      "care": {
+        "difficulty": "Mudah",
+        "lightRequirement": "Cahaya rendah hingga terang tidak langsung",
+        "wateringFrequency": "Siram setelah media mengering",
+        "placement": "Indoor"
+      },
+      "attributes": {},
+      "isFeatured": false
+    },
+    {
+      "id": "plant-004",
+      "name": "Calathea Orbifolia",
+      "slug": "calathea-orbifolia",
+      "category": "Tanaman",
+      "type": "Tanaman Indoor",
+      "description": "Tanaman berdaun lebar berpola garis lembut yang menyukai kelembapan stabil.",
+      "price": 175000,
+      "images": [
+        "/images/calathea-orbifolia-1.jpg"
+      ],
+      "stock": 4,
+      "stockStatus": "in_stock",
+      "size": "Tinggi sekitar 35 cm",
+      "care": {
+        "difficulty": "Sedang",
+        "lightRequirement": "Cahaya sedang tidak langsung",
+        "wateringFrequency": "Jaga media lembap tanpa tergenang",
+        "placement": "Indoor"
+      },
+      "attributes": {},
+      "isFeatured": false
+    },
+    {
+      "id": "plant-005",
+      "name": "Philodendron Birkin",
+      "slug": "philodendron-birkin",
+      "category": "Tanaman",
+      "type": "Tanaman Indoor",
+      "description": "Philodendron berdaun hijau gelap dengan garis putih yang tumbuh rapi.",
+      "price": 135000,
+      "images": [
+        "/images/philodendron-birkin-1.jpg"
+      ],
+      "stock": 6,
+      "stockStatus": "in_stock",
+      "size": "Tinggi sekitar 30 cm",
+      "care": {
+        "difficulty": "Sedang",
+        "lightRequirement": "Cahaya terang tidak langsung",
+        "wateringFrequency": "Siram ketika sepertiga atas media mengering",
+        "placement": "Indoor"
+      },
+      "attributes": {},
+      "isFeatured": false
+    },
+    {
+      "id": "plant-006",
+      "name": "Palem Kuning",
+      "slug": "palem-kuning",
+      "category": "Tanaman",
+      "type": "Tanaman Outdoor",
+      "description": "Palem berdaun ramping untuk teras dengan cahaya pagi.",
+      "price": 120000,
+      "images": [
+        "/images/palem-kuning-1.jpg"
+      ],
+      "stock": 7,
+      "stockStatus": "in_stock",
+      "size": "Tinggi sekitar 60 cm",
+      "care": {
+        "difficulty": "Mudah",
+        "lightRequirement": "Cahaya matahari pagi",
+        "wateringFrequency": "Siram dua sampai tiga kali per minggu",
+        "placement": "Semi-outdoor"
+      },
+      "attributes": {},
+      "isFeatured": true
+    },
+    {
+      "id": "plant-007",
+      "name": "Pucuk Merah",
+      "slug": "pucuk-merah",
+      "category": "Tanaman",
+      "type": "Tanaman Outdoor",
+      "description": "Tanaman daun berwarna muda untuk area taman yang mendapatkan matahari.",
+      "price": 75000,
+      "images": [
+        "/images/pucuk-merah-1.jpg"
+      ],
+      "stock": 9,
+      "stockStatus": "in_stock",
+      "size": "Tinggi sekitar 50 cm",
+      "care": {
+        "difficulty": "Mudah",
+        "lightRequirement": "Matahari langsung",
+        "wateringFrequency": "Siram setiap pagi saat cuaca kering",
+        "placement": "Outdoor"
+      },
+      "attributes": {},
+      "isFeatured": false
+    },
+    {
+      "id": "plant-008",
+      "name": "Bambu Jepang",
+      "slug": "bambu-jepang",
+      "category": "Tanaman",
+      "type": "Tanaman Outdoor",
+      "description": "Tanaman rimbun untuk pembatas area taman atau halaman.",
+      "price": 90000,
+      "images": [
+        "/images/bambu-jepang-1.jpg"
+      ],
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "size": "Tinggi sekitar 70 cm",
+      "care": {
+        "difficulty": "Sedang",
+        "lightRequirement": "Matahari langsung",
+        "wateringFrequency": "Siram ketika media mengering",
+        "placement": "Outdoor"
+      },
+      "attributes": {},
+      "isFeatured": false
+    },
+    {
+      "id": "plant-009",
+      "name": "Kaktus Koboi Mini",
+      "slug": "kaktus-koboi-mini",
+      "category": "Tanaman",
+      "type": "Sukulen dan Kaktus",
+      "description": "Kaktus tegak berukuran ringkas untuk meja dekat jendela.",
+      "price": 48000,
+      "images": [
+        "/images/kaktus-koboi-mini-1.jpg"
+      ],
+      "stock": 14,
+      "stockStatus": "in_stock",
+      "size": "Tinggi sekitar 15 cm",
+      "care": {
+        "difficulty": "Mudah",
+        "lightRequirement": "Cahaya terang hingga matahari pagi",
+        "wateringFrequency": "Siram setiap satu sampai dua minggu",
+        "placement": "Indoor"
+      },
+      "attributes": {},
+      "isFeatured": false
+    },
+    {
+      "id": "plant-010",
+      "name": "Haworthia Zebra",
+      "slug": "haworthia-zebra",
+      "category": "Tanaman",
+      "type": "Sukulen dan Kaktus",
+      "description": "Sukulen berdaun tebal berpola garis putih yang hemat air.",
+      "price": 42000,
+      "images": [
+        "/images/haworthia-zebra-1.jpg"
+      ],
+      "stock": 11,
+      "stockStatus": "in_stock",
+      "size": "Diameter sekitar 10 cm",
+      "care": {
+        "difficulty": "Mudah",
+        "lightRequirement": "Cahaya terang tidak langsung",
+        "wateringFrequency": "Siram setelah media benar-benar kering",
+        "placement": "Indoor"
+      },
+      "attributes": {},
+      "isFeatured": false
+    },
+    {
+      "id": "plant-011",
+      "name": "Echeveria Rosette",
+      "slug": "echeveria-rosette",
+      "category": "Tanaman",
+      "type": "Sukulen dan Kaktus",
+      "description": "Sukulen berbentuk roset dengan warna daun hijau keabu-abuan.",
+      "price": 38000,
+      "images": [
+        "/images/echeveria-rosette-1.jpg"
+      ],
+      "stock": 5,
+      "stockStatus": "in_stock",
+      "size": "Diameter sekitar 8 cm",
+      "care": {
+        "difficulty": "Sedang",
+        "lightRequirement": "Cahaya terang dan sirkulasi baik",
+        "wateringFrequency": "Siram ketika media mengering",
+        "placement": "Semi-outdoor"
+      },
+      "attributes": {},
+      "isFeatured": false
+    },
+    {
+      "id": "plant-012",
+      "name": "Anggrek Bulan Putih",
+      "slug": "anggrek-bulan-putih",
+      "category": "Tanaman",
+      "type": "Tanaman Berbunga",
+      "description": "Anggrek berbunga putih untuk area terang yang terlindung dari hujan.",
+      "price": 210000,
+      "images": [
+        "/images/anggrek-bulan-putih-1.jpg"
+      ],
+      "stock": 3,
+      "stockStatus": "in_stock",
+      "size": "Tinggi sekitar 45 cm",
+      "care": {
+        "difficulty": "Sulit",
+        "lightRequirement": "Cahaya terang tidak langsung",
+        "wateringFrequency": "Semprot akar saat hampir kering",
+        "placement": "Indoor"
+      },
+      "attributes": {},
+      "isFeatured": true
+    },
+    {
+      "id": "plant-013",
+      "name": "Mawar Mini Merah",
+      "slug": "mawar-mini-merah",
+      "category": "Tanaman",
+      "type": "Tanaman Berbunga",
+      "description": "Mawar berukuran ringkas untuk pot di teras dengan sinar pagi.",
+      "price": 85000,
+      "images": [
+        "/images/mawar-mini-merah-1.jpg"
+      ],
+      "stock": 7,
+      "stockStatus": "in_stock",
+      "size": "Tinggi sekitar 25 cm",
+      "care": {
+        "difficulty": "Sedang",
+        "lightRequirement": "Matahari pagi minimal empat jam",
+        "wateringFrequency": "Siram saat permukaan media mulai kering",
+        "placement": "Semi-outdoor"
+      },
+      "attributes": {},
+      "isFeatured": false
+    },
+    {
+      "id": "plant-014",
+      "name": "Bougenville Jingga",
+      "slug": "bougenville-jingga",
+      "category": "Tanaman",
+      "type": "Tanaman Berbunga",
+      "description": "Tanaman berbunga cerah untuk area luar ruang yang hangat.",
+      "price": 110000,
+      "images": [
+        "/images/bougenville-jingga-1.jpg"
+      ],
+      "stock": 2,
+      "stockStatus": "in_stock",
+      "size": "Tinggi sekitar 55 cm",
+      "care": {
+        "difficulty": "Sedang",
+        "lightRequirement": "Matahari langsung",
+        "wateringFrequency": "Siram ketika media hampir kering",
+        "placement": "Outdoor"
+      },
+      "attributes": {},
+      "isFeatured": false
+    },
+    {
+      "id": "plant-015",
+      "name": "Kemangi Wangi",
+      "slug": "kemangi-wangi",
+      "category": "Tanaman",
+      "type": "Tanaman Herbal dan Obat",
+      "description": "Herbal beraroma segar untuk ditanam di pot dekat dapur atau teras.",
+      "price": 30000,
+      "images": [
+        "/images/kemangi-wangi-1.jpg"
+      ],
+      "stock": 16,
+      "stockStatus": "in_stock",
+      "size": "Tinggi sekitar 20 cm",
+      "care": {
+        "difficulty": "Mudah",
+        "lightRequirement": "Matahari pagi hingga sedang",
+        "wateringFrequency": "Siram setiap hari saat cuaca panas",
+        "placement": "Semi-outdoor"
+      },
+      "attributes": {},
+      "isFeatured": false
+    },
+    {
+      "id": "plant-016",
+      "name": "Lidah Buaya",
+      "slug": "lidah-buaya",
+      "category": "Tanaman",
+      "type": "Tanaman Herbal dan Obat",
+      "description": "Tanaman berdaun tebal yang mudah dirawat di area terang.",
+      "price": 45000,
+      "images": [
+        "/images/lidah-buaya-1.jpg"
+      ],
+      "stock": 13,
+      "stockStatus": "in_stock",
+      "size": "Tinggi sekitar 25 cm",
+      "care": {
+        "difficulty": "Mudah",
+        "lightRequirement": "Cahaya terang",
+        "wateringFrequency": "Siram setelah media mengering",
+        "placement": "Indoor"
+      },
+      "attributes": {},
+      "isFeatured": false
+    },
+    {
+      "id": "plant-017",
+      "name": "Mint Daun Lebar",
+      "slug": "mint-daun-lebar",
+      "category": "Tanaman",
+      "type": "Tanaman Herbal dan Obat",
+      "description": "Herbal daun untuk pot kecil yang membutuhkan media lembap.",
+      "price": 35000,
+      "images": [
+        "/images/mint-daun-lebar-1.jpg"
+      ],
+      "stock": 8,
+      "stockStatus": "in_stock",
+      "size": "Tinggi sekitar 18 cm",
+      "care": {
+        "difficulty": "Sedang",
+        "lightRequirement": "Cahaya pagi tidak langsung",
+        "wateringFrequency": "Jaga media tetap lembap",
+        "placement": "Semi-outdoor"
+      },
+      "attributes": {},
+      "isFeatured": false
+    },
+    {
+      "id": "pot-001",
+      "name": "Pot Terracotta Klasik",
+      "slug": "pot-terracotta-klasik",
+      "category": "Pot & Planter",
+      "type": "Pot",
+      "description": "Pot terracotta berpori untuk tanaman kecil hingga sedang.",
+      "price": 45000,
+      "images": [
+        "/images/pot-terracotta-klasik-1.jpg"
+      ],
+      "stock": 15,
+      "stockStatus": "in_stock",
+      "size": "Diameter 18 cm",
+      "care": null,
+      "attributes": {
+        "material": "Terracotta"
+      },
+      "isFeatured": false
+    },
+    {
+      "id": "pot-002",
+      "name": "Pot Keramik Putih Matte",
+      "slug": "pot-keramik-putih-matte",
+      "category": "Pot & Planter",
+      "type": "Pot",
+      "description": "Pot keramik berlapis matte dengan lubang drainase.",
+      "price": 85000,
+      "images": [
+        "/images/pot-keramik-putih-matte-1.jpg"
+      ],
+      "stock": 6,
+      "stockStatus": "in_stock",
+      "size": "Diameter 16 cm",
+      "care": null,
+      "attributes": {
+        "material": "Keramik"
+      },
+      "isFeatured": false
+    },
+    {
+      "id": "pot-003",
+      "name": "Pot Plastik Terra",
+      "slug": "pot-plastik-terra",
+      "category": "Pot & Planter",
+      "type": "Pot",
+      "description": "Pot plastik ringan untuk persemaian.",
+      "price": 18000,
+      "images": [
+        "/images/pot-plastik-terra-1.jpg"
+      ],
+      "stock": 25,
+      "stockStatus": "in_stock",
+      "size": "Diameter 14 cm",
+      "care": null,
+      "attributes": {
+        "material": "Plastik daur ulang"
+      },
+      "isFeatured": false
+    },
+    {
+      "id": "pot-004",
+      "name": "Planter Beton Silinder",
+      "slug": "planter-beton-silinder",
+      "category": "Pot & Planter",
+      "type": "Planter",
+      "description": "Planter beton matte untuk tanaman lantai.",
+      "price": 165000,
+      "images": [
+        "/images/planter-beton-silinder-1.jpg"
+      ],
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "size": "Diameter 28 cm",
+      "care": null,
+      "attributes": {
+        "material": "Beton"
+      },
+      "isFeatured": false
+    },
+    {
+      "id": "pot-005",
+      "name": "Planter Rotan Anyam",
+      "slug": "planter-rotan-anyam",
+      "category": "Pot & Planter",
+      "type": "Planter",
+      "description": "Penutup pot rotan untuk tanaman indoor.",
+      "price": 125000,
+      "images": [
+        "/images/planter-rotan-anyam-1.jpg"
+      ],
+      "stock": 5,
+      "stockStatus": "in_stock",
+      "size": "Diameter 24 cm",
+      "care": null,
+      "attributes": {
+        "material": "Rotan"
+      },
+      "isFeatured": false
+    },
+    {
+      "id": "supply-001",
+      "name": "Media Tanam Serbaguna",
+      "slug": "media-tanam-serbaguna",
+      "category": "Perlengkapan Berkebun",
+      "type": "Media Tanam",
+      "description": "Campuran media tanam untuk tanaman hias dalam pot.",
+      "price": 28000,
+      "images": [
+        "/images/media-tanam-serbaguna-1.jpg"
+      ],
+      "stock": 20,
+      "stockStatus": "in_stock",
+      "size": "1 liter",
+      "care": null,
+      "attributes": {
+        "composition": "Sekam bakar, cocopeat, dan kompos"
+      },
+      "isFeatured": false
+    },
+    {
+      "id": "supply-002",
+      "name": "Cocopeat Blok",
+      "slug": "cocopeat-blok",
+      "category": "Perlengkapan Berkebun",
+      "type": "Media Tanam",
+      "description": "Cocopeat padat yang mengembang setelah direndam air.",
+      "price": 22000,
+      "images": [
+        "/images/cocopeat-blok-1.jpg"
+      ],
+      "stock": 18,
+      "stockStatus": "in_stock",
+      "size": "650 g",
+      "care": null,
+      "attributes": {
+        "composition": "Serat sabut kelapa"
+      },
+      "isFeatured": false
+    },
+    {
+      "id": "supply-003",
+      "name": "Pupuk Organik Cair",
+      "slug": "pupuk-organik-cair",
+      "category": "Perlengkapan Berkebun",
+      "type": "Pupuk",
+      "description": "Pupuk cair untuk perawatan rutin tanaman hias dan herbal.",
+      "price": 35000,
+      "images": [
+        "/images/pupuk-organik-cair-1.jpg"
+      ],
+      "stock": 14,
+      "stockStatus": "in_stock",
+      "size": "250 ml",
+      "care": null,
+      "attributes": {
+        "application": "Campurkan sesuai petunjuk kemasan"
+      },
+      "isFeatured": false
+    },
+    {
+      "id": "supply-004",
+      "name": "Pupuk Slow Release",
+      "slug": "pupuk-slow-release",
+      "category": "Perlengkapan Berkebun",
+      "type": "Pupuk",
+      "description": "Butiran pupuk lepas lambat untuk tanaman dalam pot.",
+      "price": 55000,
+      "images": [
+        "/images/pupuk-slow-release-1.jpg"
+      ],
+      "stock": 9,
+      "stockStatus": "in_stock",
+      "size": "500 g",
+      "care": null,
+      "attributes": {
+        "application": "Taburkan di permukaan media"
+      },
+      "isFeatured": false
+    },
+    {
+      "id": "supply-005",
+      "name": "Sekop Tangan Baja",
+      "slug": "sekop-tangan-baja",
+      "category": "Perlengkapan Berkebun",
+      "type": "Alat/Perlengkapan Berkebun",
+      "description": "Sekop tangan untuk memindahkan media dan menanam bibit.",
+      "price": 62000,
+      "images": [
+        "/images/sekop-tangan-baja-1.jpg"
+      ],
+      "stock": 10,
+      "stockStatus": "in_stock",
+      "size": "Panjang 30 cm",
+      "care": null,
+      "attributes": {
+        "material": "Baja tahan karat dan kayu"
+      },
+      "isFeatured": false
+    },
+    {
+      "id": "supply-006",
+      "name": "Gunting Pangkas Mini",
+      "slug": "gunting-pangkas-mini",
+      "category": "Perlengkapan Berkebun",
+      "type": "Alat/Perlengkapan Berkebun",
+      "description": "Gunting ringkas untuk merapikan daun dan batang kecil.",
+      "price": 78000,
+      "images": [
+        "/images/gunting-pangkas-mini-1.jpg"
+      ],
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "size": "Panjang 17 cm",
+      "care": null,
+      "attributes": {
+        "material": "Baja tahan karat"
+      },
+      "isFeatured": false
+    }
   ]
 }
